@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:slot_machine/slot_machine.dart';
 
 void main() {
+ 
   runApp(
     MaterialApp(
       debugShowCheckedModeBanner: false,
