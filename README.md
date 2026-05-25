@@ -1,17 +1,8 @@
-# slot_machine
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# Лабораторная работа №6. Flutter: StatefulWidget и управление состоянием
+## Выполнил работу:
+ - **ФИО:** *Абдулин Ринат Рушанович*
+ - **Группа:** *ИСП-233*
+ - **Дата:** *25.05.26*
+## Скриншот финального приложения:
+![1](img/step3_Meshcheryakov_Abdulin.png)
+![2](img/step4_Meshcheryakov_Abdulin.png)
